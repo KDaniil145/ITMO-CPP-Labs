@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+.idea/
+.vscode/
+.cache/
+compile_commands.json
+CMakeUserPresets.json
+.env
+Lab07/cache/
+Lab05/wav_file.wav
